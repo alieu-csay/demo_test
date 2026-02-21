@@ -1,13 +1,3 @@
-#!/usr/bin/env python
-# coding: utf-8
-
-# worksshop 2
-# Dr Andrew Tedder
-
-# In[46]:
-
-
-#Question one
 
 import os
 # first create an empty list list
