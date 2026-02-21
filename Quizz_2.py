@@ -1,12 +1,4 @@
 #!/usr/bin/env python
-# coding: utf-8
-
-# worksshop 2
-# Dr Andrew Tedder
-
-# In[46]:
-
-
 #Question one
 
 import os
@@ -28,10 +20,6 @@ with open(input_file, 'r') as file:
             my_list.append(headers)
 print(my_list)
 
-
-# In[64]:
-
-
 #Question two
 # sorting ALphabetically and numbering the sorted list
 
@@ -47,10 +35,6 @@ for x in range(0, len(my_list), 1):
     count = count + 1
     
 #print(sort_header)
-
-
-# In[112]:
-
 
 #Question Threee 
 
@@ -76,10 +60,6 @@ with open(input_file, 'r') as file:
 
 print(my_dict)
 
-
-# In[92]:
-
-
 # Question Four 
 
 # create a function to hold our dictionary argument
@@ -103,16 +83,9 @@ A_seq = my_workshop(input_file)
 print(A_seq)
 
 
-# In[111]:
-
-
 # printing values for only a perticular key in my_dict
 
 my_dict['>AT1G04130.1_pop1_+_m']
-
-
-# In[108]:
-
 
 # Question Five
 
@@ -121,8 +94,6 @@ my_dict['>AT1G04130.1_pop1_+_m']
 for keys in my_workshop(input_file).keys():
     print(my_workshop(input_file)[keys])
 
-
-# In[ ]:
 
 
 
